@@ -1,0 +1,2 @@
+[permissions]
+allow = ["research", "run_skill", "Bash(curl -sL 'https://developer.work.weixin.qq.com/document/path/94670' 2>/dev/null | grep -oP '(?<=<article|<div class=\"content|class=\"main-content).*?(?=</article)' | head -c 30000 | sed 's/<[^>]*>//g' | sed 's/&amp;/\\&/g' | sed 's/&lt;/</g' | sed 's/&gt;/>/g' | sed 's/&quot;/\"/g' | sed 's/&#[0-9]*;//g' | tr -s ' \\n' | head -300)", "Bash(mkdir -p:*)", "Edit"]
